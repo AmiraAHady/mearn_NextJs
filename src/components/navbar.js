@@ -37,6 +37,16 @@ export default function NavBar() {
               </Link>
             </li>
             <li className="nav-item">
+              <Link className="nav-link" href="/todo">
+                Todo
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link" href="/signup">
+                Signup
+              </Link>
+            </li>
+            {/* <li className="nav-item">
               <Link className="nav-link" href="/csr">
                 CRS
               </Link>
@@ -55,7 +65,7 @@ export default function NavBar() {
               <Link className="nav-link" href="/isr">
                 ISR
               </Link>
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>
